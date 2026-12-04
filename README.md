@@ -255,31 +255,31 @@ http://localhost:3000/api/health
 ## Screenshots
 
 ### Sign In
-![Sign In](screenshots/SignIn.png)
+![Sign In](Screenshots/SignIn.png)
 
 ### Log In
-![Log In](screenshots/LogIn.png)
+![Log In](Screenshots/LogIn.png)
 
 ### Dashboard
-![Dashboard](screenshots/Dashboard.png)
+![Dashboard](Screenshots/Dashboard.png)
 
 ### Course Page
-![Course Page](screenshots/CoursePage.png)
+![Course Page](Screenshots/CoursePage.png)
 
 ### Code Editor
-![Code Editor](screenshots/Code%20Editor.png)
+![Code Editor](Screenshots/Code%20Editor.png)
 
 ### Quiz
-![Quiz](screenshots/Quiz.png)
+![Quiz](Screenshots/Quiz.png)
 
 ### Course
-![Course](screenshots/Course.png)
+![Course](Screenshots/Course.png)
 
 ### Instructor Dashboard
-![Instructor](screenshots/Instructor.png)
+![Instructor](Screenshots/Instructor.png)
 
 ### Admin Dashboard
-![Admin](screenshots/Admin.png)
+![Admin](Screenshots/Admin.png)
 
 
 ## Project Objective
