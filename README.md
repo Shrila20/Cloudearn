@@ -239,17 +239,48 @@ http://localhost:3000/api/health
 
 ## Project Contributions
 
-**Member 1 – Application Development**
+**Siddhi Naik – Application Development**
 - Frontend development.
 - Backend REST API implementation.
 - Authentication and role-based functionality.
 - Course, lesson, assignment and quiz management.
 
-**Member 2 – Database, Cloud and DevOps**
+**Shrila Naik Tari – Database, Cloud and DevOps**
 - MySQL database configuration.
 - Azure infrastructure and deployment.
 - Jenkins CI/CD pipeline.
 - Server configuration and monitoring.
+
+
+## Screenshots
+
+### Sign In
+![Sign In](screenshots/SignIn.png)
+
+### Log In
+![Log In](screenshots/LogIn.png)
+
+### Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+### Course Page
+![Course Page](screenshots/CoursePage.png)
+
+### Code Editor
+![Code Editor](screenshots/Code%20Editor.png)
+
+### Quiz
+![Quiz](screenshots/Quiz.png)
+
+### Course
+![Course](screenshots/Course.png)
+
+### Instructor Dashboard
+![Instructor](screenshots/Instructor.png)
+
+### Admin Dashboard
+![Admin](screenshots/Admin.png)
+
 
 ## Project Objective
 
